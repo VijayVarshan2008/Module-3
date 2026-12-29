@@ -17,13 +17,16 @@ To write a Python program that accepts a string and removes the character at a s
 ## 💻 Program
 
 ```python
-def remove(a,n):
-    for i in range(0,len(a)):
-        if(i!=n):
-            print(a[i],end='')
-a=input()
-n=int(input())
-remove(a,n)
+import re
+l1=[] 
+
+items=['goal', 'new', 'user', 'sit', 'eat', 'dinner'] 
+for i in items: 
+
+   if not re.search(r"e",i): 
+      l1.append(i) 
+
+print(l1)
 ```
 
 ## Output
